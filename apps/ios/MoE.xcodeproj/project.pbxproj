@@ -1,0 +1,945 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01A9E0A2185FEAD9F72CF1CC /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00E4FCC53D59AA960ECDA30 /* AppModel.swift */; };
+		071E2B87CF9B7C5DF2B8B016 /* MoEKit in Frameworks */ = {isa = PBXBuildFile; productRef = 6E5CBE200D55F83B0E80B892 /* MoEKit */; };
+		0F15E9B2D0B8F21B0FFF205F /* MoEKit in Frameworks */ = {isa = PBXBuildFile; productRef = 6E4AC73EA029EB809461CA9B /* MoEKit */; };
+		136D068DF214BC09A4A32D4F /* YjsBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFEA26F9A9D9436AB016B138 /* YjsBridge.swift */; };
+		1AC2D085DFA1E91182142F51 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 02129C152814D4CCB5E12FC5 /* Assets.xcassets */; };
+		309CF3018B244D89988AFFED /* YjsBridgeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 830AF6C22189377DC695F613 /* YjsBridgeTests.swift */; };
+		317ACB57957BC8200556F71E /* PageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29590BC9ED00D9D6C4C1585B /* PageView.swift */; };
+		3B8AACC9178927D0CB0B1C08 /* MoEUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FE49F053B5FFD861E41FA4F /* MoEUITests.swift */; };
+		3DF6AF5A4AA8BCF400BF03D4 /* FixtureData.swift in Sources */ = {isa = PBXBuildFile; fileRef = B718DADF1A46485162C3C170 /* FixtureData.swift */; };
+		3EA3840E835F66947919D52A /* BackgroundRefresh.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDE00E82DFC83E51234DBD66 /* BackgroundRefresh.swift */; };
+		45ED167250A83A11E14B7F45 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5B865C43755D954FAE1E3BF /* RootView.swift */; };
+		4EA25B9B1A94E7D885248281 /* yjs.LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 0A5F91EB36E84A8E786887AF /* yjs.LICENSE */; };
+		4EB4B31EF9764B3099AE546F /* PairingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD8FFDFCAEE9E1EB7FAAE832 /* PairingView.swift */; };
+		587DBD2987CC17A91B55E847 /* AppLock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B4783F71EE7CE179454AFD0 /* AppLock.swift */; };
+		5A827BD019EF0AB359039C83 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 0B084B68558254F0F5932DA1 /* PrivacyInfo.xcprivacy */; };
+		6239ED012643FDD7AB1D855A /* Dictation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 488110D723ED3DD6540B2302 /* Dictation.swift */; };
+		68CE5DDE3B7C3AD634AD1A3E /* NewThreadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2907642BA57C7A04C5A01969 /* NewThreadView.swift */; };
+		6A4123141A2534E330C15260 /* MoEWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 68DBD2B94833C34A5508107C /* MoEWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		72B2F7F5D7D5CFB905F74E51 /* Notifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = A36C61726E66B2BCC35849A1 /* Notifications.swift */; };
+		7458CE9CD34D29736DCBF0D1 /* ThreadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8FE688D66D61276D2AB0FAA /* ThreadView.swift */; };
+		7B7ED21F28BE359AC5110D4C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B91361B64D23660BE9DA668 /* SettingsView.swift */; };
+		81659E8C519CD1A588ECB556 /* MoEShare.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 72890B49FF1BF8DB361011CD /* MoEShare.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		896E5217BFA964856AAB7015 /* ComposerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E6C6B5BC1AB665331BBD7B8 /* ComposerView.swift */; };
+		8BBC225328F97FF92529BAB1 /* MoEApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7874294E50DD8005D4963F18 /* MoEApp.swift */; };
+		968814B1CCC6B1EEF46C1CCC /* MarkdownText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 003AC6322DBA84B7895C8507 /* MarkdownText.swift */; };
+		ADC6954E2018CB3D48C208B9 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B23A9DA7777E4DA6B8C72A8 /* KeychainStore.swift */; };
+		B195DC15E8C6FDC2BCD5F3B1 /* MoEKit in Frameworks */ = {isa = PBXBuildFile; productRef = 46415DF55276E2AA7BD9AC00 /* MoEKit */; };
+		B45AC703BC0C6073037422EC /* AppIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04DE56A4265F182CEC7DB8BE /* AppIntents.swift */; };
+		C315612C86A9B9EF3549C516 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3434F668C02375ECA20539A5 /* LibraryView.swift */; };
+		C55D47CEB67C4EF993FA0A8C /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B3C7380BBB1BAEF60CFB3F7 /* ShareViewController.swift */; };
+		C7A41C340F40CF50996AC7C2 /* Spotlight.swift in Sources */ = {isa = PBXBuildFile; fileRef = 606C55D76044BBB155B4DECF /* Spotlight.swift */; };
+		C8B2D40576757E1631B3D387 /* MainTabs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BA628505862D11BB680A3F0 /* MainTabs.swift */; };
+		CA9BEDBB056BB5A72A9DE4A2 /* yjs.js in Resources */ = {isa = PBXBuildFile; fileRef = D0FBA2FDC5749780D8F3E60E /* yjs.js */; };
+		DED46AF415F1484A863A333A /* ChatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C04927649DF8A4C080D5B19 /* ChatsView.swift */; };
+		DF8E33C02213139EFD3D1C36 /* MoEWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0D4E9444305197D32647F8 /* MoEWidgets.swift */; };
+		EE710543DCF815F6E140F377 /* PlainPageEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D12DA8C45C2B253236762F /* PlainPageEditor.swift */; };
+		F14D13C69CC21D4FCFCACBC8 /* MoETests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 631A708FEF39E2F73DFD3E6C /* MoETests.swift */; };
+		FC90D8E2287E041957AB50D4 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EF3199719CD8E52E3C561C8 /* Theme.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1A37291F42D34B30F6CA0032 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7DDB05D9FC016F6AFF581C70 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AB7C2F95F3BBC8135E628E76;
+			remoteInfo = MoEWidgets;
+		};
+		62904B12651078F27F89C2E4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7DDB05D9FC016F6AFF581C70 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 353B41FB5A35BEEAF649DF2F;
+			remoteInfo = MoE;
+		};
+		C34646485C1F3F67215135A4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7DDB05D9FC016F6AFF581C70 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 353B41FB5A35BEEAF649DF2F;
+			remoteInfo = MoE;
+		};
+		D2FA51B5CE97A42C767C5B44 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7DDB05D9FC016F6AFF581C70 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 886659CE89B5155685466070;
+			remoteInfo = MoEShare;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CD45F11D2577B9C2C9D2BFF2 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				6A4123141A2534E330C15260 /* MoEWidgets.appex in Embed Foundation Extensions */,
+				81659E8C519CD1A588ECB556 /* MoEShare.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		003AC6322DBA84B7895C8507 /* MarkdownText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownText.swift; sourceTree = "<group>"; };
+		02129C152814D4CCB5E12FC5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		04DE56A4265F182CEC7DB8BE /* AppIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIntents.swift; sourceTree = "<group>"; };
+		0A5F91EB36E84A8E786887AF /* yjs.LICENSE */ = {isa = PBXFileReference; path = yjs.LICENSE; sourceTree = "<group>"; };
+		0B084B68558254F0F5932DA1 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		0B3C7380BBB1BAEF60CFB3F7 /* ShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareViewController.swift; sourceTree = "<group>"; };
+		17ED5A0E0471682DE7835237 /* MoETests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MoETests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1ABF558F2639E88DE42A9E6C /* MoEUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MoEUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2907642BA57C7A04C5A01969 /* NewThreadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewThreadView.swift; sourceTree = "<group>"; };
+		29590BC9ED00D9D6C4C1585B /* PageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageView.swift; sourceTree = "<group>"; };
+		2B23A9DA7777E4DA6B8C72A8 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		2BA628505862D11BB680A3F0 /* MainTabs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabs.swift; sourceTree = "<group>"; };
+		2C04927649DF8A4C080D5B19 /* ChatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatsView.swift; sourceTree = "<group>"; };
+		2EF3199719CD8E52E3C561C8 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		3434F668C02375ECA20539A5 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		3B4783F71EE7CE179454AFD0 /* AppLock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLock.swift; sourceTree = "<group>"; };
+		3E6C6B5BC1AB665331BBD7B8 /* ComposerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposerView.swift; sourceTree = "<group>"; };
+		488110D723ED3DD6540B2302 /* Dictation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dictation.swift; sourceTree = "<group>"; };
+		606C55D76044BBB155B4DECF /* Spotlight.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Spotlight.swift; sourceTree = "<group>"; };
+		631A708FEF39E2F73DFD3E6C /* MoETests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoETests.swift; sourceTree = "<group>"; };
+		68DBD2B94833C34A5508107C /* MoEWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = MoEWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		72890B49FF1BF8DB361011CD /* MoEShare.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = MoEShare.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		74D12DA8C45C2B253236762F /* PlainPageEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlainPageEditor.swift; sourceTree = "<group>"; };
+		7874294E50DD8005D4963F18 /* MoEApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoEApp.swift; sourceTree = "<group>"; };
+		830AF6C22189377DC695F613 /* YjsBridgeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YjsBridgeTests.swift; sourceTree = "<group>"; };
+		8B91361B64D23660BE9DA668 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		8FE49F053B5FFD861E41FA4F /* MoEUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoEUITests.swift; sourceTree = "<group>"; };
+		932775F2D49A3D621997F35F /* MoE.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MoE.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A36C61726E66B2BCC35849A1 /* Notifications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notifications.swift; sourceTree = "<group>"; };
+		A5B865C43755D954FAE1E3BF /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		A914EEF310B775A345A1048F /* MoEKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = MoEKit; path = MoEKit; sourceTree = SOURCE_ROOT; };
+		AA0D4E9444305197D32647F8 /* MoEWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoEWidgets.swift; sourceTree = "<group>"; };
+		AD8FFDFCAEE9E1EB7FAAE832 /* PairingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingView.swift; sourceTree = "<group>"; };
+		AFEA26F9A9D9436AB016B138 /* YjsBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YjsBridge.swift; sourceTree = "<group>"; };
+		B718DADF1A46485162C3C170 /* FixtureData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FixtureData.swift; sourceTree = "<group>"; };
+		CDE00E82DFC83E51234DBD66 /* BackgroundRefresh.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundRefresh.swift; sourceTree = "<group>"; };
+		D0FBA2FDC5749780D8F3E60E /* yjs.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = yjs.js; sourceTree = "<group>"; };
+		F00E4FCC53D59AA960ECDA30 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		F8FE688D66D61276D2AB0FAA /* ThreadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThreadView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		24D4959AD5CB047C34B26C01 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F15E9B2D0B8F21B0FFF205F /* MoEKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		51F1918FB0C04E5FA2EC6BF5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				071E2B87CF9B7C5DF2B8B016 /* MoEKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ABE275DC0F789588D8BC2268 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B195DC15E8C6FDC2BCD5F3B1 /* MoEKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1CB35FBD8180745DD7660AC9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				932775F2D49A3D621997F35F /* MoE.app */,
+				72890B49FF1BF8DB361011CD /* MoEShare.appex */,
+				17ED5A0E0471682DE7835237 /* MoETests.xctest */,
+				1ABF558F2639E88DE42A9E6C /* MoEUITests.xctest */,
+				68DBD2B94833C34A5508107C /* MoEWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		952C562D07A2EBF9D19BE5F3 /* ShareExtension */ = {
+			isa = PBXGroup;
+			children = (
+				0B3C7380BBB1BAEF60CFB3F7 /* ShareViewController.swift */,
+			);
+			path = ShareExtension;
+			sourceTree = "<group>";
+		};
+		A00EB7D66276DEA20E4F2B31 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				8FE49F053B5FFD861E41FA4F /* MoEUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		A5DF4818A0E9E5DF09C91D81 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				04DE56A4265F182CEC7DB8BE /* AppIntents.swift */,
+				3B4783F71EE7CE179454AFD0 /* AppLock.swift */,
+				F00E4FCC53D59AA960ECDA30 /* AppModel.swift */,
+				CDE00E82DFC83E51234DBD66 /* BackgroundRefresh.swift */,
+				2C04927649DF8A4C080D5B19 /* ChatsView.swift */,
+				3E6C6B5BC1AB665331BBD7B8 /* ComposerView.swift */,
+				488110D723ED3DD6540B2302 /* Dictation.swift */,
+				B718DADF1A46485162C3C170 /* FixtureData.swift */,
+				2B23A9DA7777E4DA6B8C72A8 /* KeychainStore.swift */,
+				3434F668C02375ECA20539A5 /* LibraryView.swift */,
+				2BA628505862D11BB680A3F0 /* MainTabs.swift */,
+				003AC6322DBA84B7895C8507 /* MarkdownText.swift */,
+				7874294E50DD8005D4963F18 /* MoEApp.swift */,
+				2907642BA57C7A04C5A01969 /* NewThreadView.swift */,
+				A36C61726E66B2BCC35849A1 /* Notifications.swift */,
+				29590BC9ED00D9D6C4C1585B /* PageView.swift */,
+				AD8FFDFCAEE9E1EB7FAAE832 /* PairingView.swift */,
+				74D12DA8C45C2B253236762F /* PlainPageEditor.swift */,
+				A5B865C43755D954FAE1E3BF /* RootView.swift */,
+				8B91361B64D23660BE9DA668 /* SettingsView.swift */,
+				606C55D76044BBB155B4DECF /* Spotlight.swift */,
+				2EF3199719CD8E52E3C561C8 /* Theme.swift */,
+				F8FE688D66D61276D2AB0FAA /* ThreadView.swift */,
+				AFEA26F9A9D9436AB016B138 /* YjsBridge.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		ADB0327CBC5BB0713E33F0BF /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				A914EEF310B775A345A1048F /* MoEKit */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		B0C148C7009CBF7E42187567 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				02129C152814D4CCB5E12FC5 /* Assets.xcassets */,
+				0B084B68558254F0F5932DA1 /* PrivacyInfo.xcprivacy */,
+				D0FBA2FDC5749780D8F3E60E /* yjs.js */,
+				0A5F91EB36E84A8E786887AF /* yjs.LICENSE */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		DB7272D9079FA01FA601AA4A = {
+			isa = PBXGroup;
+			children = (
+				ADB0327CBC5BB0713E33F0BF /* Packages */,
+				B0C148C7009CBF7E42187567 /* Resources */,
+				952C562D07A2EBF9D19BE5F3 /* ShareExtension */,
+				A5DF4818A0E9E5DF09C91D81 /* Sources */,
+				F3C97A5E0B85CC8D24AD71F8 /* Tests */,
+				A00EB7D66276DEA20E4F2B31 /* UITests */,
+				DDA9EB0906477E8B0D59B81A /* Widgets */,
+				1CB35FBD8180745DD7660AC9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DDA9EB0906477E8B0D59B81A /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				AA0D4E9444305197D32647F8 /* MoEWidgets.swift */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		F3C97A5E0B85CC8D24AD71F8 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				631A708FEF39E2F73DFD3E6C /* MoETests.swift */,
+				830AF6C22189377DC695F613 /* YjsBridgeTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		353B41FB5A35BEEAF649DF2F /* MoE */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF51B2D72EF4E4F5161CC356 /* Build configuration list for PBXNativeTarget "MoE" */;
+			buildPhases = (
+				16C430D759B50D39E29E7F3A /* Sources */,
+				7CCC0BDD9E8D60F48527B0D1 /* Resources */,
+				24D4959AD5CB047C34B26C01 /* Frameworks */,
+				CD45F11D2577B9C2C9D2BFF2 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				08745CB5E84A8C83E4EEEA43 /* PBXTargetDependency */,
+				0B91EB550EFEF1981A06944C /* PBXTargetDependency */,
+			);
+			name = MoE;
+			packageProductDependencies = (
+				6E4AC73EA029EB809461CA9B /* MoEKit */,
+			);
+			productName = MoE;
+			productReference = 932775F2D49A3D621997F35F /* MoE.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3DE06FC29F0C569215FE1C08 /* MoEUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 68A528D15DA8FF749D2DCAE5 /* Build configuration list for PBXNativeTarget "MoEUITests" */;
+			buildPhases = (
+				5AD9067885DC757D8C89B2B8 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0416253757E62C4DCADAE9F3 /* PBXTargetDependency */,
+			);
+			name = MoEUITests;
+			packageProductDependencies = (
+			);
+			productName = MoEUITests;
+			productReference = 1ABF558F2639E88DE42A9E6C /* MoEUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		886659CE89B5155685466070 /* MoEShare */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6ABA74D5F7FF3793912D2CA5 /* Build configuration list for PBXNativeTarget "MoEShare" */;
+			buildPhases = (
+				82C4EBB375FF8487533774BF /* Sources */,
+				51F1918FB0C04E5FA2EC6BF5 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MoEShare;
+			packageProductDependencies = (
+				6E5CBE200D55F83B0E80B892 /* MoEKit */,
+			);
+			productName = MoEShare;
+			productReference = 72890B49FF1BF8DB361011CD /* MoEShare.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		AB7C2F95F3BBC8135E628E76 /* MoEWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7A1FDC9799129A0229F418DC /* Build configuration list for PBXNativeTarget "MoEWidgets" */;
+			buildPhases = (
+				EF36C4BDA7CAC3BC026C54F0 /* Sources */,
+				ABE275DC0F789588D8BC2268 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MoEWidgets;
+			packageProductDependencies = (
+				46415DF55276E2AA7BD9AC00 /* MoEKit */,
+			);
+			productName = MoEWidgets;
+			productReference = 68DBD2B94833C34A5508107C /* MoEWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F3F2B7CD4FACFD540379E156 /* MoETests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 74C64ED56FFA138FDD437968 /* Build configuration list for PBXNativeTarget "MoETests" */;
+			buildPhases = (
+				A841C31A5CAB35B5ADF61113 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2BD8E98B8AF0D0C4A587A1F5 /* PBXTargetDependency */,
+			);
+			name = MoETests;
+			packageProductDependencies = (
+			);
+			productName = MoETests;
+			productReference = 17ED5A0E0471682DE7835237 /* MoETests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7DDB05D9FC016F6AFF581C70 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					353B41FB5A35BEEAF649DF2F = {
+						DevelopmentTeam = 47X7GGT6ZB;
+						ProvisioningStyle = Automatic;
+					};
+					3DE06FC29F0C569215FE1C08 = {
+						DevelopmentTeam = 47X7GGT6ZB;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 353B41FB5A35BEEAF649DF2F;
+					};
+					886659CE89B5155685466070 = {
+						DevelopmentTeam = 47X7GGT6ZB;
+						ProvisioningStyle = Automatic;
+					};
+					AB7C2F95F3BBC8135E628E76 = {
+						DevelopmentTeam = 47X7GGT6ZB;
+						ProvisioningStyle = Automatic;
+					};
+					F3F2B7CD4FACFD540379E156 = {
+						DevelopmentTeam = 47X7GGT6ZB;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 97398EAE1BF873BB1BCBD624 /* Build configuration list for PBXProject "MoE" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = DB7272D9079FA01FA601AA4A;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8A5B318ACFFA144CACB8AC5B /* XCLocalSwiftPackageReference "MoEKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1CB35FBD8180745DD7660AC9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				353B41FB5A35BEEAF649DF2F /* MoE */,
+				AB7C2F95F3BBC8135E628E76 /* MoEWidgets */,
+				886659CE89B5155685466070 /* MoEShare */,
+				F3F2B7CD4FACFD540379E156 /* MoETests */,
+				3DE06FC29F0C569215FE1C08 /* MoEUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7CCC0BDD9E8D60F48527B0D1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1AC2D085DFA1E91182142F51 /* Assets.xcassets in Resources */,
+				5A827BD019EF0AB359039C83 /* PrivacyInfo.xcprivacy in Resources */,
+				4EA25B9B1A94E7D885248281 /* yjs.LICENSE in Resources */,
+				CA9BEDBB056BB5A72A9DE4A2 /* yjs.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		16C430D759B50D39E29E7F3A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B45AC703BC0C6073037422EC /* AppIntents.swift in Sources */,
+				587DBD2987CC17A91B55E847 /* AppLock.swift in Sources */,
+				01A9E0A2185FEAD9F72CF1CC /* AppModel.swift in Sources */,
+				3EA3840E835F66947919D52A /* BackgroundRefresh.swift in Sources */,
+				DED46AF415F1484A863A333A /* ChatsView.swift in Sources */,
+				896E5217BFA964856AAB7015 /* ComposerView.swift in Sources */,
+				6239ED012643FDD7AB1D855A /* Dictation.swift in Sources */,
+				3DF6AF5A4AA8BCF400BF03D4 /* FixtureData.swift in Sources */,
+				ADC6954E2018CB3D48C208B9 /* KeychainStore.swift in Sources */,
+				C315612C86A9B9EF3549C516 /* LibraryView.swift in Sources */,
+				C8B2D40576757E1631B3D387 /* MainTabs.swift in Sources */,
+				968814B1CCC6B1EEF46C1CCC /* MarkdownText.swift in Sources */,
+				8BBC225328F97FF92529BAB1 /* MoEApp.swift in Sources */,
+				68CE5DDE3B7C3AD634AD1A3E /* NewThreadView.swift in Sources */,
+				72B2F7F5D7D5CFB905F74E51 /* Notifications.swift in Sources */,
+				317ACB57957BC8200556F71E /* PageView.swift in Sources */,
+				4EB4B31EF9764B3099AE546F /* PairingView.swift in Sources */,
+				EE710543DCF815F6E140F377 /* PlainPageEditor.swift in Sources */,
+				45ED167250A83A11E14B7F45 /* RootView.swift in Sources */,
+				7B7ED21F28BE359AC5110D4C /* SettingsView.swift in Sources */,
+				C7A41C340F40CF50996AC7C2 /* Spotlight.swift in Sources */,
+				FC90D8E2287E041957AB50D4 /* Theme.swift in Sources */,
+				7458CE9CD34D29736DCBF0D1 /* ThreadView.swift in Sources */,
+				136D068DF214BC09A4A32D4F /* YjsBridge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5AD9067885DC757D8C89B2B8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B8AACC9178927D0CB0B1C08 /* MoEUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		82C4EBB375FF8487533774BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C55D47CEB67C4EF993FA0A8C /* ShareViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A841C31A5CAB35B5ADF61113 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F14D13C69CC21D4FCFCACBC8 /* MoETests.swift in Sources */,
+				309CF3018B244D89988AFFED /* YjsBridgeTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EF36C4BDA7CAC3BC026C54F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF8E33C02213139EFD3D1C36 /* MoEWidgets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0416253757E62C4DCADAE9F3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 353B41FB5A35BEEAF649DF2F /* MoE */;
+			targetProxy = 62904B12651078F27F89C2E4 /* PBXContainerItemProxy */;
+		};
+		08745CB5E84A8C83E4EEEA43 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AB7C2F95F3BBC8135E628E76 /* MoEWidgets */;
+			targetProxy = 1A37291F42D34B30F6CA0032 /* PBXContainerItemProxy */;
+		};
+		0B91EB550EFEF1981A06944C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 886659CE89B5155685466070 /* MoEShare */;
+			targetProxy = D2FA51B5CE97A42C767C5B44 /* PBXContainerItemProxy */;
+		};
+		2BD8E98B8AF0D0C4A587A1F5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 353B41FB5A35BEEAF649DF2F /* MoE */;
+			targetProxy = C34646485C1F3F67215135A4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		169AC81BD1D831A16D4BD03C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MoE.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = "";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.olivermikkola.moe;
+				PRODUCT_NAME = MoE;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2386C7A16537A63586BCA9AC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MoE.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = "";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.olivermikkola.moe;
+				PRODUCT_NAME = MoE;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2D85E074ADBFA73625C8FE70 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 47X7GGT6ZB;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		340AEAC3D7E8DC995A314223 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = MoEWidgets.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = "";
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.olivermikkola.moe.widgets;
+				PRODUCT_NAME = MoEWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		53CE9E8B80B9155F3CD716E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.olivermikkola.moe.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MoE;
+			};
+			name = Release;
+		};
+		5C18655F8AD60CB79B6D3095 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.olivermikkola.moe.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MoE;
+			};
+			name = Debug;
+		};
+		7503F1772717F690E7D15D62 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = MoEWidgets.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = "";
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.olivermikkola.moe.widgets;
+				PRODUCT_NAME = MoEWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B588EE56A4B6868A464CA482 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 47X7GGT6ZB;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BF83580DB664577459DDA75C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.olivermikkola.moe.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MoE.app/MoE";
+			};
+			name = Release;
+		};
+		C0699EB29ACE80EDA4A367F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = MoEShare.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = "";
+				INFOPLIST_FILE = ShareExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.olivermikkola.moe.share;
+				PRODUCT_NAME = MoEShare;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CB9BA4B752F58BF7609D42FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.olivermikkola.moe.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MoE.app/MoE";
+			};
+			name = Debug;
+		};
+		F6D9409A5DFCD803A78BE517 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = MoEShare.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = "";
+				INFOPLIST_FILE = ShareExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.olivermikkola.moe.share;
+				PRODUCT_NAME = MoEShare;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		68A528D15DA8FF749D2DCAE5 /* Build configuration list for PBXNativeTarget "MoEUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5C18655F8AD60CB79B6D3095 /* Debug */,
+				53CE9E8B80B9155F3CD716E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6ABA74D5F7FF3793912D2CA5 /* Build configuration list for PBXNativeTarget "MoEShare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C0699EB29ACE80EDA4A367F0 /* Debug */,
+				F6D9409A5DFCD803A78BE517 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		74C64ED56FFA138FDD437968 /* Build configuration list for PBXNativeTarget "MoETests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CB9BA4B752F58BF7609D42FD /* Debug */,
+				BF83580DB664577459DDA75C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7A1FDC9799129A0229F418DC /* Build configuration list for PBXNativeTarget "MoEWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7503F1772717F690E7D15D62 /* Debug */,
+				340AEAC3D7E8DC995A314223 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		97398EAE1BF873BB1BCBD624 /* Build configuration list for PBXProject "MoE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B588EE56A4B6868A464CA482 /* Debug */,
+				2D85E074ADBFA73625C8FE70 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AF51B2D72EF4E4F5161CC356 /* Build configuration list for PBXNativeTarget "MoE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				169AC81BD1D831A16D4BD03C /* Debug */,
+				2386C7A16537A63586BCA9AC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		8A5B318ACFFA144CACB8AC5B /* XCLocalSwiftPackageReference "MoEKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = MoEKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		46415DF55276E2AA7BD9AC00 /* MoEKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MoEKit;
+		};
+		6E4AC73EA029EB809461CA9B /* MoEKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MoEKit;
+		};
+		6E5CBE200D55F83B0E80B892 /* MoEKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MoEKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 7DDB05D9FC016F6AFF581C70 /* Project object */;
+}

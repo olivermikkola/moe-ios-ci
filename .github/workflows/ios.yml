@@ -1,0 +1,51 @@
+# Builds the native iOS app on a real macOS runner. No Apple account: the
+# simulator suite verifies the UI and the unsigned archive checks packaging.
+# Xcode Cloud signs and delivers TestFlight builds from the private repo.
+name: iOS
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  simulator-and-device:
+    name: Native iOS build and UI proof
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Generate the project with the Xcode Cloud hook
+        run: bash apps/ios/ci_scripts/ci_post_clone.sh
+
+      - name: Swift package tests
+        run: |
+          set -euo pipefail
+          cd apps/ios/MoEKit
+          swift test
+
+      - name: Simulator build, XCTest and screenshots
+        run: bash apps/ios/scripts/test-ios-simulator.sh
+
+      - name: Unsigned iPhone archive and extension checks
+        run: bash apps/ios/scripts/build-ios-device.sh --archive
+
+      # The tests above are the check. Keeping their screenshots is a convenience,
+      # and a full artifact store must not turn a passing build red.
+      - name: Keep the test bundle and screenshots
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-simulator
+          path: artifacts/**
+          if-no-files-found: warn
+          retention-days: 7
