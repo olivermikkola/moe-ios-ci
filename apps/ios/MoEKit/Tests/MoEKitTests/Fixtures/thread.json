@@ -1,0 +1,21 @@
+{
+  "summary": {
+    "id": "claude:abc",
+    "title": "Fix the failing build",
+    "harness": "claude",
+    "model": "sonnet",
+    "model_label": "Sonnet",
+    "effort": "high",
+    "status": "busy",
+    "last_preview": "Running the tests",
+    "updated_at": 1794410522949,
+    "pending_approval": {"id": "a1", "conversation_id": "claude:abc", "tool_name": "shell", "target": "cargo publish"}
+  },
+  "messages": [
+    {"id": "m1", "role": "user", "harness": "claude", "timestamp": "2026-11-11T15:08:34.909+00:00", "text": "Fix it", "thinking": null, "tools": [], "images": [], "streaming": false},
+    {"id": "m2", "role": "assistant", "harness": "claude", "model": "sonnet", "timestamp": "2026-11-11T15:08:48.469+00:00", "text": "**Done**", "thinking": null, "tools": [{"name": "shell", "summary": "cargo publish", "status": "done"}], "images": [], "streaming": false}
+  ],
+  "running_tasks": [],
+  "truncated": false,
+  "total_messages": 2
+}
