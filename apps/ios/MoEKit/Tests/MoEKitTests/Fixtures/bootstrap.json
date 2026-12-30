@@ -1,0 +1,47 @@
+{
+  "archived": [],
+  "conversations": [
+    {
+      "id": "claude:abc",
+      "raw_id": "abc",
+      "title": "Fix the failing build",
+      "subtitle": "home · oliver",
+      "workdir": "/home/oliver/Projects/moe",
+      "harness": "claude",
+      "profile": null,
+      "profile_label": "",
+      "model": "sonnet",
+      "model_label": "Sonnet",
+      "effort": "high",
+      "status": "idle",
+      "running_tasks_count": 0,
+      "running_task_label": null,
+      "updated_at": 1794410522949,
+      "pinned": false,
+      "last_preview": "Running the tests",
+      "pr_links": [],
+      "pending_approval": null
+    },
+    {
+      "id": "keel:def",
+      "title": "Read the notes",
+      "harness": "keel",
+      "model": "local",
+      "model_label": "Keel 4B",
+      "effort": "medium",
+      "status": "busy",
+      "last_preview": "Reading a page",
+      "updated_at": 1794410522000,
+      "pending_approval": {"id": "a1", "conversation_id": "keel:def", "tool_name": "shell", "target": "cargo publish"}
+    }
+  ],
+  "harnesses": [
+    {"id": "claude", "name": "Claude Code", "short_name": "Claude", "models": [{"id": "sonnet", "label": "Sonnet", "default_effort": "medium"}], "efforts": ["low", "medium", "high"]}
+  ],
+  "pending_approvals": [{"id": "a1", "conversation_id": "keel:def", "tool_name": "shell", "target": "cargo publish"}],
+  "home": "/home/oliver",
+  "profiles": [],
+  "safety_mode": null,
+  "sprints": [],
+  "swarm_sessions": []
+}
