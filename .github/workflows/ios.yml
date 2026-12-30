@@ -132,3 +132,34 @@ jobs:
         run: python3 ci/requeue_ios.py
       - if: steps.decide.outputs.action == 'requeue'
         run: gh workflow run ios.yml --repo "$REPO" --ref "$BRANCH" -f try=$((TRY + 1))
+
+  shots:
+    name: Put the screenshots on this branch
+    needs: simulator-and-device
+    if: always() && contains(fromJSON('["success", "failure"]'), needs.simulator-and-device.result)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v4
+        with:
+          name: ios-simulator
+          path: /tmp/art
+      - run: |
+          python3 -m venv /tmp/v && /tmp/v/bin/pip -q install pillow
+          mkdir -p shots/full
+          for f in build test; do grep -nE "error:|Test Case.*(failed|passed)|Executed|BUILD|TEST" /tmp/art/xcodebuild-$f.log | tail -200 > shots/full/log-$f.txt || true; done
+          /tmp/v/bin/python - <<'P'
+          import json, pathlib, re
+          from PIL import Image
+          d = pathlib.Path("/tmp/art/attachments"); m = d / "manifest.json"
+          for t in (json.loads(m.read_text()) if m.exists() else []):
+              for a in t.get("attachments", []):
+                  n = re.sub(r"_\d+_[0-9A-F-]{36}", "", a.get("suggestedHumanReadableName", a["exportedFileName"]))
+                  if n.endswith(".png"):
+                      i = Image.open(d / a["exportedFileName"]).convert("RGB"); i.thumbnail((1500, 1500)); i.save("shots/full/" + n[:-4] + ".jpg", quality=85)
+          P
+          git config user.name "MoE CI"; git config user.email "ci@moe.invalid"
+          git add -f shots && git commit -qm "Screenshots: full" && git pull -q --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF"
