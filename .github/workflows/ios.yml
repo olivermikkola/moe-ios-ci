@@ -1,134 +1,44 @@
-# Tests the iPhone app on GitHub's free Macs. Macs are scarce, so one job uses
-# one, and whatever Linux can do runs there instead. No Apple account: the
-# simulator suite checks the UI and the unsigned archive checks packaging.
-# Xcode Cloud signs and delivers TestFlight builds from the private repo.
+# Timing experiment on this branch only: same tests, different iOS versions.
 name: iOS
-
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
-    inputs:
-      try:
-        description: How many times this snapshot has queued for a Mac
-        default: "1"
-
 permissions:
   contents: read
-  actions: read
-
 concurrency:
   group: ios-${{ github.ref }}
   cancel-in-progress: true
-
 jobs:
-  linux:
-    name: Swift package tests (Linux)
-    runs-on: ubuntu-24.04
-    container: swift:6.2-noble
-    timeout-minutes: 15
-    steps:
-      - uses: actions/checkout@v7
-      - run: bash apps/ios/scripts/check-linux.sh
-
-  # The same files never need a second Mac run, on any branch. The marker is
-  # uploaded only after every check below passed.
-  files:
-    name: Have these files passed before?
-    runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    outputs:
-      key: ${{ steps.look.outputs.key }}
-      passed: ${{ steps.look.outputs.passed }}
-    steps:
-      - uses: actions/checkout@v7
-      - id: look
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          key=$(git ls-files -s -- . ':!*.md' | sha256sum | cut -c1-40)
-          passed=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=passed-$key" --jq '[.artifacts[] | select(.expired | not)] | length > 0')
-          printf 'key=%s\npassed=%s\n' "$key" "$passed" | tee -a "$GITHUB_OUTPUT"
-
-  simulator-and-device:
-    name: Native iOS build and UI proof
-    needs: files
-    if: needs.files.outputs.passed != 'true'
+  mac:
+    name: ${{ matrix.runtime }}
     runs-on: macos-26
     timeout-minutes: 45
-    steps:
-      - uses: actions/checkout@v7
-
-      # Its first start takes minutes, so it starts now and boots while Xcode builds.
-      - name: Start the simulator
-        run: xcrun simctl boot "$(python3 apps/ios/scripts/ios-simulator.py)"
-
-      - name: Generate the project with the Xcode Cloud hook
-        run: bash apps/ios/ci_scripts/ci_post_clone.sh
-
-      - name: Swift package tests
-        run: |
-          set -euo pipefail
-          cd apps/ios/MoEKit
-          swift test
-
-      - name: Unsigned iPhone archive and extension checks
-        run: bash apps/ios/scripts/build-ios-device.sh --archive
-
-      - name: Simulator build, XCTest and screenshots
-        run: bash apps/ios/scripts/test-ios-simulator.sh
-
-      # The tests above are the check. Keeping their screenshots is a convenience,
-      # and a full artifact store must not turn a passing build red.
-      - name: Keep the test bundle and screenshots
-        if: always()
-        continue-on-error: true
-        uses: actions/upload-artifact@v4
-        with:
-          name: ios-simulator
-          path: artifacts/**
-          if-no-files-found: warn
-          retention-days: 7
-
-  passed:
-    name: Remember that these files passed
-    needs: [files, linux, simulator-and-device]
-    runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    steps:
-      - run: echo "$GITHUB_SHA" > passed
-      - uses: actions/upload-artifact@v4
-        with:
-          name: passed-${{ needs.files.outputs.key }}
-          path: passed
-          retention-days: 30
-
-  # GitHub drops a job that no Mac picked up in about 15 minutes. Queue it again,
-  # but leave failures and deliberate cancels alone: the script tells them apart.
-  # (GitHub has reported such a job here as "abandoned" as well as "cancelled".)
-  requeue:
-    name: Queue again if GitHub had no Mac
-    needs: simulator-and-device
-    if: always() && !contains(fromJSON('["success", "skipped", "failure"]'), needs.simulator-and-device.result)
-    runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    permissions:
-      contents: read
-      actions: write
-      checks: read
+    strategy:
+      fail-fast: false
+      matrix:
+        runtime: [iOS-26-5, iOS-26-2]
     env:
-      GH_TOKEN: ${{ github.token }}
-      REPO: ${{ github.repository }}
-      BRANCH: ${{ github.ref_name }}
-      TRY: ${{ inputs.try || '1' }}
+      WANT: ${{ matrix.runtime }}
+      HOMEBREW_NO_AUTO_UPDATE: "1"
     steps:
       - uses: actions/checkout@v7
-      - id: decide
-        env:
-          RUN_ID: ${{ github.run_id }}
-          RUN_ATTEMPT: ${{ github.run_attempt }}
-          SHA: ${{ github.sha }}
-        run: python3 ci/requeue_ios.py
-      - if: steps.decide.outputs.action == 'requeue'
-        run: gh workflow run ios.yml --repo "$REPO" --ref "$BRANCH" -f try=$((TRY + 1))
+      - name: Generate the project
+        run: bash apps/ios/ci_scripts/ci_post_clone.sh
+      - name: Pick the phone
+        run: |
+          id=$(xcrun simctl list devices available --json | python3 -c "import json,sys,os; d=json.load(sys.stdin)['devices']; print(next(x['udid'] for k,v in d.items() if k.endswith(os.environ['WANT']) for x in v if x['name'].startswith('iPhone')))")
+          echo "SIM=$id" >> "$GITHUB_ENV"; sysctl -n hw.ncpu hw.memsize
+      - name: Build
+        run: |
+          set -o pipefail
+          xcodebuild build-for-testing -project apps/ios/MoE.xcodeproj -scheme MoE -destination "platform=iOS Simulator,id=$SIM" -derivedDataPath build/ios-simulator CODE_SIGNING_ALLOWED=YES CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM="" CODE_SIGN_STYLE=Manual | tail -3
+      - name: Boot alone
+        run: xcrun simctl bootstatus "$SIM" -b | tail -3
+      - name: Load after boot
+        run: for i in 1 2 3; do uptime; ps -Aro %cpu,comm | head -8; sleep 10; done
+      - name: Tests
+        run: |
+          set -o pipefail
+          xcodebuild test-without-building -project apps/ios/MoE.xcodeproj -scheme MoE -destination "platform=iOS Simulator,id=$SIM" -parallel-testing-enabled NO -derivedDataPath build/ios-simulator CODE_SIGNING_ALLOWED=YES CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM="" CODE_SIGN_STYLE=Manual | grep -E "Test (Case|Suite)|error:|Executed|\*\*"
+      - name: Load after tests
+        if: always()
+        run: uptime; ps -Aro %cpu,comm | head -12; vm_stat | head -8
