@@ -1,0 +1,43 @@
+30:Test Case '-[MoETests.DictationTests testTextFromBeforeAPauseStaysInTheMessage]' passed (1.247 seconds).
+32:	 Executed 1 test, with 0 failures (0 unexpected) in 1.247 (1.249) seconds
+35:Test Case '-[MoETests.FixtureModelTests testFixtureLoadsAndMutates]' passed (0.011 seconds).
+37:Test Case '-[MoETests.FixtureModelTests testNotificationDelegateDeliversPendingThreadTap]' passed (0.001 seconds).
+39:Test Case '-[MoETests.FixtureModelTests testNotifyOnFinishDefaultsTrueAndPersists]' passed (0.006 seconds).
+41:Test Case '-[MoETests.FixtureModelTests testPairingPhaseCanBeForced]' passed (0.001 seconds).
+43:Test Case '-[MoETests.FixtureModelTests testQueueWaitsWhileBusyPausesOnStopAndDispatchesWhenReady]' passed (0.056 seconds).
+47:Test Case '-[MoETests.FixtureModelTests testUnpairClearsTheWidgetSnapshotAndKeepsSharedDrafts]' passed (0.016 seconds).
+49:	 Executed 6 tests, with 0 failures (0 unexpected) in 0.089 (0.092) seconds
+52:Test Case '-[MoETests.KeychainStoreTests testTokenRoundTrip]' passed (13.738 seconds).
+54:	 Executed 1 test, with 0 failures (0 unexpected) in 13.738 (13.739) seconds
+57:Test Case '-[MoETests.MarkdownTests testLinksAreUnderlined]' passed (0.050 seconds).
+59:Test Case '-[MoETests.MarkdownTests testNestedListsKeepTheirDepthAndCodeKeepsItsLanguage]' passed (0.002 seconds).
+61:Test Case '-[MoETests.MarkdownTests testPlainTextSurvives]' passed (0.001 seconds).
+63:Test Case '-[MoETests.MarkdownTests testRemoteImagesNeverBecomeImageAttachments]' passed (0.001 seconds).
+65:	 Executed 4 tests, with 0 failures (0 unexpected) in 0.053 (0.055) seconds
+71:Test Case '-[MoETests.PairingRecoveryTests testQueuedMessagesGoOutOneByOneAfterLeavingTheChat]' passed (0.058 seconds).
+77:Test Case '-[MoETests.PairingRecoveryTests testRetryAfterEnrollmentUsesTheSavedPairing]' passed (0.103 seconds).
+79:	 Executed 2 tests, with 0 failures (0 unexpected) in 0.161 (0.189) seconds
+82:Test Case '-[MoETests.YjsBridgeTests testEmptyTextStillMakesAParagraph]' passed (0.042 seconds).
+84:Test Case '-[MoETests.YjsBridgeTests testShippedBundleMakesAnUpdate]' passed (0.005 seconds).
+86:	 Executed 2 tests, with 0 failures (0 unexpected) in 0.047 (0.048) seconds
+88:	 Executed 16 tests, with 0 failures (0 unexpected) in 15.336 (15.374) seconds
+90:	 Executed 16 tests, with 0 failures (0 unexpected) in 15.336 (15.375) seconds
+132:Test Case '-[MoEUITests.MoEUITests testApprovalCanBeApprovedOnce]' passed (49.041 seconds).
+184:Test Case '-[MoEUITests.MoEUITests testCanQueueMessageWhileAgentWorks]' passed (34.162 seconds).
+264:Test Case '-[MoEUITests.MoEUITests testChatOpensAtTheNewestMessageAndSendsInstantly]' passed (43.131 seconds).
+297:Test Case '-[MoEUITests.MoEUITests testChoosingAnAgentForANewChat]' passed (13.232 seconds).
+397:Test Case '-[MoEUITests.MoEUITests testEveryTabAndNativeScreens]' passed (34.013 seconds).
+466:Test Case '-[MoEUITests.MoEUITests testHandOverStartsAnotherAgentOnTheChat]' passed (32.194 seconds).
+519:Test Case '-[MoEUITests.MoEUITests testLightModeAndLargeText]' passed (28.953 seconds).
+572:Test Case '-[MoEUITests.MoEUITests testPageCanBeSaved]' passed (21.901 seconds).
+591:Test Case '-[MoEUITests.MoEUITests testPairingScreen]' passed (7.774 seconds).
+683:Test Case '-[MoEUITests.MoEUITests testPickedPhotoIsAttachedToTheMessage]' passed (44.375 seconds).
+738:Test Case '-[MoEUITests.MoEUITests testPlainEditorOpens]' passed (27.050 seconds).
+839:Test Case '-[MoEUITests.MoEUITests testProjectHoldsChatsFromEveryAgentAndStartsNewOnes]' passed (45.833 seconds).
+918:Test Case '-[MoEUITests.MoEUITests testRetryingFirstMessageReusesTheCreatedChat]' passed (29.536 seconds).
+979:Test Case '-[MoEUITests.MoEUITests testStepsOpenAndTheQuestionStaysOneTapAway]' passed (18.406 seconds).
+1034:Test Case '-[MoEUITests.MoEUITests testTableOpensNativeTableScreen]' passed (19.565 seconds).
+1036:	 Executed 15 tests, with 0 failures (0 unexpected) in 449.166 (449.193) seconds
+1038:	 Executed 15 tests, with 0 failures (0 unexpected) in 449.166 (449.194) seconds
+1040:	 Executed 15 tests, with 0 failures (0 unexpected) in 449.166 (449.195) seconds
+1048:** TEST EXECUTE SUCCEEDED **
